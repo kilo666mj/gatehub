@@ -3,13 +3,13 @@ module gatehub
 go 1.27.1
 
 require (
-	go.michaelspost.com/gatekit v0.7.4
-	go.michaelspost.com/oidcrp v0.4.5
-	modernc.org/sqlite v1.63.0
+	go.michaelspost.com/gatekit v0.7.5
+	go.michaelspost.com/oidcrp v0.4.6
+	modernc.org/sqlite v1.64.0
 )
 
 require (
-	github.com/coreos/go-oidc/v3 v3.21.0 // indirect
+	github.com/coreos/go-oidc/v3 v3.22.0 // indirect
 	github.com/dustin/go-humanize v1.1.0 // indirect
 	github.com/go-jose/go-jose/v4 v4.1.9 // indirect
 	github.com/google/uuid v1.6.0 // indirect
